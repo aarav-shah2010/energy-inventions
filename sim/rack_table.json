@@ -1,0 +1,86 @@
+{
+ "low guess": {
+  "fans off": {
+   "end": 32.9,
+   "peak": 32.9,
+   "fan_wh": 0.0
+  },
+  "all fans full": {
+   "end": 25.1,
+   "peak": 25.1,
+   "fan_wh": 0.45
+  },
+  "one thermostat on shelf 2": {
+   "end": 32.9,
+   "peak": 32.9,
+   "fan_wh": 0.0
+  },
+  "Dead Zone": {
+   "end": 26.4,
+   "peak": 26.4,
+   "fan_wh": 0.05
+  },
+  "Dead Zone, shelf blocked": {
+   "end": 26.9,
+   "peak": 27.5,
+   "fan_wh": 0.17
+  },
+  "own fan only, shelf blocked": null
+ },
+ "middle": {
+  "fans off": {
+   "end": 32.9,
+   "peak": 32.9,
+   "fan_wh": 0.0
+  },
+  "all fans full": {
+   "end": 24.4,
+   "peak": 24.4,
+   "fan_wh": 0.45
+  },
+  "one thermostat on shelf 2": {
+   "end": 32.9,
+   "peak": 32.9,
+   "fan_wh": 0.0
+  },
+  "Dead Zone": {
+   "end": 26.0,
+   "peak": 26.0,
+   "fan_wh": 0.03
+  },
+  "Dead Zone, shelf blocked": {
+   "end": 27.1,
+   "peak": 27.1,
+   "fan_wh": 0.09
+  },
+  "own fan only, shelf blocked": null
+ },
+ "high guess": {
+  "fans off": {
+   "end": 32.9,
+   "peak": 32.9,
+   "fan_wh": 0.0
+  },
+  "all fans full": {
+   "end": 24.0,
+   "peak": 24.0,
+   "fan_wh": 0.45
+  },
+  "one thermostat on shelf 2": {
+   "end": 32.9,
+   "peak": 32.9,
+   "fan_wh": 0.0
+  },
+  "Dead Zone": {
+   "end": 25.8,
+   "peak": 25.8,
+   "fan_wh": 0.02
+  },
+  "Dead Zone, shelf blocked": {
+   "end": 26.7,
+   "peak": 26.7,
+   "fan_wh": 0.06
+  },
+  "own fan only, shelf blocked": null
+ }
+}

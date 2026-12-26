@@ -1,0 +1,80 @@
+{
+ "triage_minutes": {
+  "alone": [
+   2.3,
+   2.3,
+   2.3
+  ],
+  "share": [
+   3.2,
+   3.1,
+   3.3
+  ],
+  "shed": [
+   12.4,
+   12.3,
+   12.6
+  ],
+  "second_link": [
+   13.7,
+   13.5,
+   13.8
+  ]
+ },
+ "nightice": {
+  "no ice": {
+   "at60": 31.2,
+   "peak": 31.7,
+   "ice_left_pct": null
+  },
+  "small fan 50 L/min": {
+   "at60": 21.2,
+   "peak": 23.4,
+   "ice_left_pct": 47
+  },
+  "big fan 100 L/min": {
+   "at60": 16.4,
+   "peak": 19.3,
+   "ice_left_pct": 31
+  },
+  "big fan + film": {
+   "at60": 15.9,
+   "peak": 19.2,
+   "ice_left_pct": 33
+  }
+ },
+ "loopback": {
+  "U=200": {
+   "eff": 33,
+   "cold_out": 20.5,
+   "watts": 238
+  },
+  "U=450": {
+   "eff": 57,
+   "cold_out": 26.7,
+   "watts": 411
+  },
+  "U=800": {
+   "eff": 75,
+   "cold_out": 31.5,
+   "watts": 544
+  }
+ },
+ "loopback_flow": {
+  "0.2 L/min": {
+   "eff": 82,
+   "cold_out": 33.4,
+   "watts": 298
+  },
+  "0.4 L/min": {
+   "eff": 57,
+   "cold_out": 26.7,
+   "watts": 411
+  },
+  "0.6 L/min": {
+   "eff": 42,
+   "cold_out": 23.0,
+   "watts": 461
+  }
+ }
+}
